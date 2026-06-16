@@ -144,3 +144,11 @@
    =========================== */
 [dir="rtl"] .ml-auto { margin-right: auto; margin-left: 0; }
 [dir="rtl"] .mr-auto { margin-left: auto; margin-right: 0; }
+
+/* ===========================
+   FAQ Items
+   =========================== */
+[dir="rtl"] .faq-item summary::after {
+    right: auto;
+    left: 24px;
+}
