@@ -1,0 +1,370 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | CarePulse</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">
+                <div class="nav-brand-icon">+</div>
+                <span>CarePulse</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="home-2.html">Home 2</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="care-packages.html">Packages</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+                <button id="rtlToggle" class="action-icon" aria-label="Toggle RTL" title="Toggle RTL">⇄</button>
+                <a href="dashboard.html" class="action-icon" aria-label="Dashboard" title="Dashboard">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+                </a>
+                <a href="login.html" class="btn btn-primary" style="height: 44px; padding: 0 20px;">Login</a>
+                <button class="mobile-menu-toggle action-icon" aria-label="Toggle Menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding-top: 160px; padding-bottom: 60px;" class="bg-secondary">
+        <div class="container text-center fade-up">
+            <h1>Premium Healthcare Services</h1>
+            <p class="subheading" style="max-width: 600px; margin: 0 auto;">Comprehensive, medical-grade care delivered directly to your home.</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section style="padding: 60px 0 100px;">
+        <div class="container">
+            <div class="grid-3">
+                <div class="card fade-up">
+                    <img src="assets/images/service_home_nursing.png" alt="Home Nursing" style="margin-bottom: 24px; height: 240px; width: 100%; object-fit: cover; border-radius: 12px;">
+                    <h3 class="card-title">Home Nursing</h3>
+                    <p class="card-text">Professional medical assistance, wound care, and health monitoring from certified registered nurses.</p>
+                    <a href="service-details.html" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="card fade-up" style="transition-delay: 0.1s;">
+                    <img src="assets/images/service_post_surgery.png" alt="Post-Surgery Recovery" style="margin-bottom: 24px; height: 240px; width: 100%; object-fit: cover; border-radius: 12px;">
+                    <h3 class="card-title">Post-Surgery Recovery</h3>
+                    <p class="card-text">Specialized care plans to ensure a safe, comfortable, and rapid recovery after hospital discharge.</p>
+                    <a href="service-details.html" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="card fade-up" style="transition-delay: 0.2s;">
+                    <img src="assets/images/service_elder_care.png" alt="Elder Care" style="margin-bottom: 24px; height: 240px; width: 100%; object-fit: cover; border-radius: 12px;">
+                    <h3 class="card-title">Elder Care</h3>
+                    <p class="card-text">Compassionate daily living assistance, memory care, and companionship for seniors.</p>
+                    <a href="service-details.html" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="card fade-up">
+                    <img src="assets/images/service_medication.png" alt="Medication Assistance" style="margin-bottom: 24px; height: 240px; width: 100%; object-fit: cover; border-radius: 12px;">
+                    <h3 class="card-title">Medication Assistance</h3>
+                    <p class="card-text">Strict adherence to prescribed schedules, administration support, and pharmacy coordination.</p>
+                    <a href="service-details.html" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="card fade-up" style="transition-delay: 0.1s;">
+                    <img src="assets/images/service_mobility.png" alt="Mobility Support" style="margin-bottom: 24px; height: 240px; width: 100%; object-fit: cover; border-radius: 12px;">
+                    <h3 class="card-title">Mobility Support</h3>
+                    <p class="card-text">Safe transfer techniques, fall prevention strategies, and prescribed exercise assistance.</p>
+                    <a href="service-details.html" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="card fade-up" style="transition-delay: 0.2s;">
+                    <img src="assets/images/service_chronic_care.png" alt="Chronic Care Monitoring" style="margin-bottom: 24px; height: 240px; width: 100%; object-fit: cover; border-radius: 12px;">
+                    <h3 class="card-title">Chronic Care Monitoring</h3>
+                    <p class="card-text">Ongoing vitals tracking and management for conditions like diabetes or heart disease.</p>
+                    <a href="service-details.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. Service Process (Ultra Premium) -->
+    <style>
+        .premium-process-wrap {
+            background: var(--secondary-bg);
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0;
+            color: var(--text-primary);
+        }
+        /* Glowing Orbs for background */
+        .process-glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.5;
+            z-index: 0;
+            animation: float-glow 10s infinite alternate;
+        }
+        .glow-1 { top: -10%; left: -10%; width: 600px; height: 600px; background: rgba(14, 165, 233, 0.15); }
+        .glow-2 { bottom: -10%; right: -10%; width: 600px; height: 600px; background: rgba(14, 165, 233, 0.1); }
+        
+        @keyframes float-glow {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(50px, 50px) scale(1.1); }
+        }
+
+        .process-cards-container {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 80px;
+        }
+
+        .premium-step-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 48px 32px;
+            border-radius: 24px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 320px;
+        }
+        
+        .premium-step-card:hover {
+            border-color: var(--primary-accent);
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* Massive Background Number */
+        .step-bg-num {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            font-size: 80px;
+            font-weight: 800;
+            line-height: 1;
+            color: var(--text-primary);
+            opacity: 0.06;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+            pointer-events: none;
+        }
+        .premium-step-card:hover .step-bg-num {
+            opacity: 0.15;
+            transform: scale(1.05) translate(-4px, 4px);
+        }
+
+        .step-progress-bar {
+            height: 4px;
+            width: 0%;
+            background: var(--primary-accent);
+            border-radius: 4px;
+            transition: width 0.6s ease;
+        }
+        .premium-step-card:hover .step-progress-bar {
+            width: 100%;
+        }
+
+        @media (max-width: 992px) {
+            .process-cards-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .blueprint-header {
+                justify-content: center !important;
+                text-align: center !important;
+                flex-direction: column !important;
+                align-items: center !important;
+            }
+            .blueprint-header > div,
+            .blueprint-header p {
+                max-width: 100% !important;
+                text-align: center !important;
+            }
+        }
+        @media (max-width: 640px) {
+            .process-cards-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <section class="premium-process-wrap">
+        <div class="process-glow glow-1"></div>
+        <div class="process-glow glow-2"></div>
+        
+        <div class="container fade-up" style="position: relative; z-index: 2;">
+            <div class="blueprint-header" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px;">
+                <div style="max-width: 600px;">
+                    <div style="color: var(--primary-accent); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; margin-bottom: 16px;">The CarePulse Blueprint</div>
+                    <h2 style="font-size: 48px; line-height: 1.1; margin: 0; color: var(--text-primary);">A masterclass in <br><span style="color: var(--text-secondary);">concierge care.</span></h2>
+                </div>
+                <p style="color: var(--text-secondary); max-width: 400px; margin: 0; font-size: 16px; line-height: 1.6;">
+                    We have engineered a completely seamless 4-phase intake process to guarantee absolute precision and comfort from day one.
+                </p>
+            </div>
+            
+            <div class="process-cards-container">
+                <!-- Step 1 -->
+                <div class="premium-step-card fade-up">
+                    <div class="step-bg-num">01</div>
+                    <div>
+                        <div style="width: 12px; height: 12px; background: var(--primary-accent); border-radius: 50%; margin-bottom: 24px; box-shadow: 0 0 15px var(--primary-accent);"></div>
+                        <h3 style="font-size: 24px; margin-bottom: 16px; color: var(--text-primary);">Clinical Intake</h3>
+                        <p style="color: var(--text-secondary); font-size: 15px; margin: 0; line-height: 1.6;">An in-depth, home-based evaluation by our lead clinical directors to map out every medical and lifestyle requirement.</p>
+                    </div>
+                    <div style="margin-top: 32px; background: var(--border-color); height: 4px; border-radius: 4px; overflow: hidden;">
+                        <div class="step-progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="premium-step-card fade-up" style="transition-delay: 0.1s;">
+                    <div class="step-bg-num">02</div>
+                    <div>
+                        <div style="width: 12px; height: 12px; background: var(--text-secondary); border-radius: 50%; margin-bottom: 24px;"></div>
+                        <h3 style="font-size: 24px; margin-bottom: 16px; color: var(--text-primary);">Bespoke Plan</h3>
+                        <p style="color: var(--text-secondary); font-size: 15px; margin: 0; line-height: 1.6;">We architect a custom care schedule that integrates perfectly into your daily routine, emphasizing dignity and independence.</p>
+                    </div>
+                    <div style="margin-top: 32px; background: var(--border-color); height: 4px; border-radius: 4px; overflow: hidden;">
+                        <div class="step-progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="premium-step-card fade-up" style="transition-delay: 0.2s;">
+                    <div class="step-bg-num">03</div>
+                    <div>
+                        <div style="width: 12px; height: 12px; background: var(--text-secondary); border-radius: 50%; margin-bottom: 24px;"></div>
+                        <h3 style="font-size: 24px; margin-bottom: 16px; color: var(--text-primary);">Expert Match</h3>
+                        <p style="color: var(--text-secondary); font-size: 15px; margin: 0; line-height: 1.6;">We pair you with a top-tier medical professional chosen specifically for their clinical expertise and personality fit.</p>
+                    </div>
+                    <div style="margin-top: 32px; background: var(--border-color); height: 4px; border-radius: 4px; overflow: hidden;">
+                        <div class="step-progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="premium-step-card fade-up" style="transition-delay: 0.3s;">
+                    <div class="step-bg-num">04</div>
+                    <div>
+                        <div style="width: 12px; height: 12px; background: var(--text-secondary); border-radius: 50%; margin-bottom: 24px;"></div>
+                        <h3 style="font-size: 24px; margin-bottom: 16px; color: var(--text-primary);">Active Care</h3>
+                        <p style="color: var(--text-secondary); font-size: 15px; margin: 0; line-height: 1.6;">Care commences with 24/7 digital monitoring, providing our team and your family with constant, transparent oversight.</p>
+                    </div>
+                    <div style="margin-top: 32px; background: var(--border-color); height: 4px; border-radius: 4px; overflow: hidden;">
+                        <div class="step-progress-bar"></div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Premium Guarantee Banner -->
+    <section class="premium-section" style="padding: 80px 0; background: var(--primary-bg); color: var(--text-primary); text-align: center;">
+        <div class="container fade-up">
+            <h2 style="font-size: 36px; margin-bottom: 24px;">The CarePulse Guarantee</h2>
+            <p style="color: var(--text-secondary); font-size: 18px; max-width: 700px; margin: 0 auto 40px;">If for any reason you feel your assigned caregiver is not the perfect fit for your family, we will provide a seamless replacement within 24 hours, no questions asked.</p>
+            <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="color: var(--highlight-accent); font-size: 24px;">✓</div>
+                    <span style="font-weight: 600;">100% Satisfaction</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="color: var(--highlight-accent); font-size: 24px;">✓</div>
+                    <span style="font-weight: 600;">Zero Hidden Fees</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="color: var(--highlight-accent); font-size: 24px;">✓</div>
+                    <span style="font-weight: 600;">Immediate Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Final Call to Action -->
+    <section class="premium-section" style="padding: 100px 0; background: var(--primary-bg);">
+        <div class="container fade-up text-center">
+            <div style="max-width: 600px; margin: 0 auto; background: var(--card-bg); padding: 64px; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
+                <h2 style="font-size: 32px; margin-bottom: 16px;">Ready to elevate your home care?</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 32px;">Schedule a free, no-obligation consultation with our clinical directors today.</p>
+                <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                    <a href="contact.html" class="btn btn-primary" style="height: 56px; padding: 0 40px; font-size: 16px;">Book Consultation</a>
+                    <a href="tel:18002273669" class="btn btn-secondary" style="height: 56px; padding: 0 40px; font-size: 16px;">Call Us Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top grid-4">
+                <div class="footer-widget">
+                    <a href="index.html" class="nav-brand" style="margin-bottom: 24px; display: inline-flex;">
+                        <div class="nav-brand-icon">+</div>
+                        <span>CarePulse</span>
+                    </a>
+                    <p style="color: var(--text-secondary); margin-bottom: 24px;">Professional in-home nursing and post-surgery care services you can trust.</p>
+                    <div class="social-icons-contact" style="display: flex; gap: 12px;">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-widget">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="care-packages.html">Care Packages</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li>📞 1-800-CARE-NOW</li>
+                        <li>✉️ support@carepulse.com</li>
+                        <li>📍 123 Health Ave, Medical District</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" style="justify-content: center; text-align: center;">
+                <p>&copy; 2026 CarePulse Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
