@@ -49,12 +49,12 @@ h1, h2, h3, h4, h5, h6 {
     line-height: 1.2;
 }
 
-h1 { font-size: 72px; font-weight: 580; letter-spacing: -1px; }
-h2 { font-size: 48px; font-weight: 540; letter-spacing: -0.5px; }
-h3 { font-size: 32px; font-weight: 520; }
-h4 { font-size: 24px; font-weight: 500; }
-h5 { font-size: 20px; font-weight: 500; }
-h6 { font-size: 16px; font-weight: 500; }
+h1 { font-size: 48px; font-weight: 580; letter-spacing: -1px; }
+h2 { font-size: 36px; font-weight: 540; letter-spacing: -0.5px; }
+h3 { font-size: 28px; font-weight: 520; }
+h4 { font-size: 22px; font-weight: 500; }
+h5 { font-size: 18px; font-weight: 500; }
+h6 { font-size: 15px; font-weight: 500; }
 
 p, span, div {
     font-weight: 400;
@@ -86,13 +86,13 @@ label {
 
 /* Responsive Typography */
 @media (max-width: 1024px) {
-    h1 { font-size: 44px; }
-    h2 { font-size: 36px; }
+    h1 { font-size: 38px; }
+    h2 { font-size: 30px; }
 }
 
 @media (max-width: 768px) {
-    h1 { font-size: 34px; }
-    h2 { font-size: 30px; }
+    h1 { font-size: 32px; }
+    h2 { font-size: 26px; }
 }
 
 /* Container */
@@ -145,6 +145,19 @@ label {
     border-color: var(--primary-accent) !important;
 }
 
+.btn-outline {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.btn-outline:hover {
+    background-color: var(--secondary-bg);
+    border-color: var(--text-secondary);
+    color: var(--text-primary);
+    transform: translateY(-2px);
+}
+
 .btn-accent {
     background-color: var(--highlight-accent);
     color: var(--text-primary);
@@ -156,10 +169,103 @@ label {
     box-shadow: 0 12px 28px rgba(212, 163, 115, 0.35);
 }
 
+/* Healthcare Top Bar */
+.healthcare-top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 36px;
+    background-color: #0b1329; /* Deep medical navy */
+    color: #f1f5f9;
+    font-size: 13px;
+    z-index: 1001;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    transition: var(--transition);
+}
+
+.top-bar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.top-bar-left, .top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.emergency-tag {
+    background-color: #ef4444; /* Alert Red */
+    color: #ffffff;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-right: 6px;
+}
+
+.top-bar-link {
+    color: #f1f5f9;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: var(--transition);
+}
+
+.top-bar-link:hover {
+    color: var(--primary-accent);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #10b981; /* Green pulse */
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    animation: status-pulse 2s infinite;
+}
+
+@keyframes status-pulse {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    }
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+    }
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar-right {
+        display: none;
+    }
+    .top-bar-container {
+        justify-content: center;
+    }
+}
+
 /* Navbar */
 .navbar {
     position: fixed;
-    top: 0;
+    top: 36px; /* Offset to fit the healthcare top bar */
     left: 0;
     width: 100%;
     height: 88px;
@@ -209,18 +315,15 @@ label {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 18px; /* Reduced from 28px to prevent overlapping */
     list-style: none;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
 }
 
 .nav-links a {
     text-decoration: none;
     color: var(--text-secondary);
-    font-weight: 480;
-    font-size: 15px;
+    font-weight: 500;
+    font-size: 14px; /* Reduced from 15px */
     transition: var(--transition);
 }
 
@@ -231,7 +334,15 @@ label {
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 10px; /* Reduced from 16px to increase spacing */
+}
+
+.nav-actions .btn {
+    height: 38px !important;
+    padding: 0 16px !important;
+    font-size: 14px !important;
+    border-radius: 8px !important;
+    line-height: 1 !important;
 }
 
 .action-icon {
@@ -239,9 +350,9 @@ label {
     border: none;
     color: var(--text-secondary);
     cursor: pointer;
-    font-size: 20px;
-    width: 44px;
-    height: 44px;
+    font-size: 18px; /* Reduced from 20px */
+    width: 38px; /* Reduced from 44px */
+    height: 38px; /* Reduced from 44px */
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -550,7 +661,7 @@ select.form-control {
     display: flex;
     align-items: center;
     background-color: var(--primary-bg);
-    padding-top: 88px; /* Account for navbar */
+    padding-top: 124px; /* Account for navbar + top bar */
     padding-bottom: 60px; /* Prevent image hugging bottom on mobile */
     border-bottom: 1px solid var(--border-color);
 }
@@ -578,7 +689,7 @@ select.form-control {
     padding-top: 60px;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
     .hero-premium-grid {
         grid-template-columns: 1fr;
         gap: 60px;
@@ -630,7 +741,7 @@ select.form-control {
 }
 
 .hero-premium h1 {
-    font-size: clamp(40px, 5vw, 64px);
+    font-size: clamp(36px, 4.5vw, 52px);
     line-height: 1.15;
     margin-bottom: 24px;
     letter-spacing: -0.02em;
@@ -1297,5 +1408,28 @@ th {
     .hero-premium-actions .btn {
         width: 100%;
         margin: 0 !important;
+    }
+}
+
+/* Desktop Navbar Centering */
+@media (min-width: 1200px) {
+    .nav-links {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        margin-left: -30px; /* Optically balanced to adjust for wider right action group */
+    }
+}
+
+@media (min-width: 1025px) and (max-width: 1199px) {
+    .nav-brand {
+        flex: 1;
+    }
+    .nav-links {
+        margin: 0 auto;
+    }
+    .nav-actions {
+        flex: 1;
+        justify-content: flex-end;
     }
 }

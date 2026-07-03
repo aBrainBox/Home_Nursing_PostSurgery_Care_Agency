@@ -11,11 +11,35 @@
 </head>
 <body>
 
+    <!-- Healthcare Top Bar -->
+    <div class="healthcare-top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                <a href="tel:18002273669" class="top-bar-link" style="color: #ef4444; font-weight: 700;">
+                    <span class="emergency-tag">Emergency</span> 24/7 Hotline: 1-800-CARE-NOW
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-bar-item" style="color: #f1f5f9; display: flex; align-items: center; gap: 6px;">
+                    <span class="status-dot"></span>
+                    <span>Accepting Post-Surgery & Elder Care Patients</span>
+                </div>
+                <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.2);"></div>
+                <a href="contact.html" class="top-bar-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Find Clinic</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="nav-brand">
-                <div class="nav-brand-icon">+</div>
-                <span>CarePulse</span>
+                <div class="nav-brand-icon" style="background: linear-gradient(135deg, #0284c7, #0ea5e9); border-radius: 8px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </div>
+                <span style="font-weight: 700; letter-spacing: -0.5px; color: var(--text-primary);">CarePulse</span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -27,12 +51,15 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
                 <button id="rtlToggle" class="action-icon" aria-label="Toggle RTL" title="Toggle RTL">⇄</button>
                 <a href="dashboard.html" class="action-icon" aria-label="Dashboard" title="Dashboard">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
                 </a>
                 <a href="login.html" class="btn btn-primary" style="height: 44px; padding: 0 20px;">Login</a>
+                <a href="book-care.html" class="btn btn-secondary" style="height: 44px; padding: 0 20px; font-weight: 600;">Book Care</a>
                 <button class="mobile-menu-toggle action-icon" aria-label="Toggle Menu">☰</button>
             </div>
         </div>
@@ -63,7 +90,7 @@
                 max-width: 800px;
                 margin: 0 auto 24px;
                 color: #fff;
-                font-size: clamp(32px, 5vw, 64px);
+                font-size: clamp(32px, 4.5vw, 48px);
                 line-height: 1.15;
             ">A Seamless Pathway to Better Health at Home</h1>
             <p class="subheading fade-up" style="
@@ -97,7 +124,7 @@
                 <!-- Content Side -->
                 <div class="fade-up" style="transition-delay: 0.2s;">
                     <div class="badge-premium" style="margin-bottom: 16px;">Trust & Security</div>
-                    <h2 style="font-size: 40px; line-height: 1.2; margin-bottom: 24px;">Elite Personnel Verification</h2>
+                    <h2 style="font-size: 32px; line-height: 1.2; margin-bottom: 24px;">Elite Personnel Verification</h2>
                     <p class="subheading" style="margin-bottom: 40px;">Every caregiver must pass our uncompromising executive review process before stepping into your home.</p>
                     
                     <div style="display: flex; flex-direction: column; gap: 32px;">
@@ -128,7 +155,7 @@
                 <!-- Content Side -->
                 <div class="fade-up service-card-content">
                     <div style="text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--primary-accent); margin-bottom: 16px; font-weight: 600;">Service Packages</div>
-                    <h2 style="font-size: 36px; color: white; margin-bottom: 24px;">Luxurious Post-Surgery & Elder Care</h2>
+                    <h2 style="font-size: 30px; color: white; margin-bottom: 24px;">Luxurious Post-Surgery & Elder Care</h2>
                     <p style="color: #94A3B8; margin-bottom: 40px; font-size: 16px; line-height: 1.6;">Our signature care packages are tailored to provide maximum comfort and clinical excellence within your own residence.</p>
                     
                     <div style="border-left: 2px solid rgba(255,255,255,0.1); padding-left: 24px; margin-bottom: 32px;">
@@ -154,7 +181,7 @@
             <div class="grid-2 tab-stack" style="align-items: center; gap: 80px;">
                 <!-- Content Side -->
                 <div class="fade-up">
-                    <h2 style="font-size: 40px; line-height: 1.2; margin-bottom: 24px;">Absolute Transparency in Pricing</h2>
+                    <h2 style="font-size: 32px; line-height: 1.2; margin-bottom: 24px;">Absolute Transparency in Pricing</h2>
                     <p class="subheading" style="margin-bottom: 40px;">No hidden fees. No surprise weekend rates. Just a clear, honest agreement focused on delivering premium value.</p>
                     
                     <div class="pricing-card-mobile" style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 32px; box-shadow: var(--shadow);">
@@ -195,7 +222,7 @@
                 <!-- Content Side -->
                 <div class="fade-up">
                     <div class="badge-premium" style="margin-bottom: 16px;">Our Process</div>
-                    <h2 style="font-size: 40px; line-height: 1.2; margin-bottom: 32px;">Seamless Intake Experience</h2>
+                    <h2 style="font-size: 32px; line-height: 1.2; margin-bottom: 32px;">Seamless Intake Experience</h2>
                     
                     <div style="display: flex; flex-direction: column; gap: 0; position: relative; border-left: 2px solid var(--border-color); margin-left: 12px; padding-left: 32px;">
                         <div style="position: relative; margin-bottom: 32px;">
@@ -225,7 +252,7 @@
         <div style="position: absolute; inset: 0; background: url('assets/images/compassion_care_home2.png') center/cover; opacity: 0.15;"></div>
         <div class="container" style="position: relative; z-index: 1;">
             <div class="badge-premium" style="margin-bottom: 24px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: white;">Verified Experience</div>
-            <h2 style="font-size: 32px; font-weight: 400; font-style: italic; max-width: 900px; margin: 0 auto 32px; line-height: 1.5; color: rgba(255,255,255,0.9);">
+            <h2 style="font-size: 28px; font-weight: 400; font-style: italic; max-width: 900px; margin: 0 auto 32px; line-height: 1.5; color: rgba(255,255,255,0.9);">
                 "The level of dignity, respect, and clinical excellence the CarePulse team brought into our home completely transformed my mother's post-surgery recovery."
             </h2>
             <div style="font-weight: 600; font-size: 18px; letter-spacing: 1px; color: var(--primary-accent);">
@@ -243,7 +270,7 @@
             <div class="grid-2 tab-stack" style="align-items: center; gap: 80px;">
                 <!-- Content Side -->
                 <div class="fade-up">
-                    <h2 style="font-size: 40px; line-height: 1.2; margin-bottom: 24px;">Integrated Smart <span style="background: linear-gradient(90deg, var(--primary-accent), var(--secondary-accent)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">Vitals Monitoring</span></h2>
+                    <h2 style="font-size: 32px; line-height: 1.2; margin-bottom: 24px;">Integrated Smart <span style="background: linear-gradient(90deg, var(--primary-accent), var(--secondary-accent)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">Vitals Monitoring</span></h2>
                     <p class="subheading" style="margin-bottom: 32px;">Every premium care package includes state-of-the-art home monitoring equipment, syncing real-time data directly to our clinical oversight team.</p>
                     
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
@@ -311,9 +338,18 @@
                 <div class="footer-widget">
                     <h4>Contact Info</h4>
                     <ul class="footer-links">
-                        <li>📞 1-800-CARE-NOW</li>
-                        <li>✉️ support@carepulse.com</li>
-                        <li>📍 123 Health Ave, Medical District</li>
+                        <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>1-800-CARE-NOW</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>support@carepulse.com</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>123 Health Ave, Medical District</span>
+                        </li>
                     </ul>
                 </div>
             </div>

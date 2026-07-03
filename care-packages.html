@@ -11,11 +11,35 @@
 </head>
 <body>
 
+    <!-- Healthcare Top Bar -->
+    <div class="healthcare-top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                <a href="tel:18002273669" class="top-bar-link" style="color: #ef4444; font-weight: 700;">
+                    <span class="emergency-tag">Emergency</span> 24/7 Hotline: 1-800-CARE-NOW
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-bar-item" style="color: #f1f5f9; display: flex; align-items: center; gap: 6px;">
+                    <span class="status-dot"></span>
+                    <span>Accepting Post-Surgery & Elder Care Patients</span>
+                </div>
+                <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.2);"></div>
+                <a href="contact.html" class="top-bar-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Find Clinic</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="nav-brand">
-                <div class="nav-brand-icon">+</div>
-                <span>CarePulse</span>
+                <div class="nav-brand-icon" style="background: linear-gradient(135deg, #0284c7, #0ea5e9); border-radius: 8px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </div>
+                <span style="font-weight: 700; letter-spacing: -0.5px; color: var(--text-primary);">CarePulse</span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -27,12 +51,15 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
                 <button id="rtlToggle" class="action-icon" aria-label="Toggle RTL" title="Toggle RTL">⇄</button>
                 <a href="dashboard.html" class="action-icon" aria-label="Dashboard" title="Dashboard">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
                 </a>
                 <a href="login.html" class="btn btn-primary" style="height: 44px; padding: 0 20px;">Login</a>
+                <a href="book-care.html" class="btn btn-secondary" style="height: 44px; padding: 0 20px; font-weight: 600;">Book Care</a>
                 <button class="mobile-menu-toggle action-icon" aria-label="Toggle Menu">☰</button>
             </div>
         </div>
@@ -240,19 +267,23 @@
             <div class="concierge-grid">
                 <div>
                     <div class="badge-premium" style="margin-bottom: 16px;">Elite Add-On</div>
-                    <h2 style="font-size: 40px; line-height: 1.2; margin-bottom: 24px;">The Concierge <span style="color: var(--primary-accent);">Care Upgrade</span></h2>
+                    <h2 style="font-size: 32px; line-height: 1.2; margin-bottom: 24px;">The Concierge <span style="color: var(--primary-accent);">Care Upgrade</span></h2>
                     <p style="color: var(--text-secondary); font-size: 18px; line-height: 1.6;">Elevate any package with our exclusive Concierge Care tier. Experience VIP medical liaison services, priority scheduling, and a dedicated Care Manager who acts as your personal health advocate.</p>
                     
                     <ul class="concierge-list">
                         <li class="fade-up" style="transition-delay: 0.1s;">
-                            <div class="concierge-icon-wrap">⚕️</div>
+                            <div class="concierge-icon-wrap" style="display: flex; align-items: center; justify-content: center; color: var(--primary-accent);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            </div>
                             <div>
                                 <h4 style="margin: 0 0 8px; font-size: 18px; color: var(--text-primary);">Direct Doctor Liaison</h4>
                                 <p style="margin: 0;">We handle all communication with your primary care physicians and specialists, ensuring absolute clinical alignment.</p>
                             </div>
                         </li>
                         <li class="fade-up" style="transition-delay: 0.2s;">
-                            <div class="concierge-icon-wrap">⭐</div>
+                            <div class="concierge-icon-wrap" style="display: flex; align-items: center; justify-content: center; color: var(--primary-accent);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
                             <div>
                                 <h4 style="margin: 0 0 8px; font-size: 18px; color: var(--text-primary);">Dedicated Care Manager</h4>
                                 <p style="margin: 0;">A senior RN assigned specifically to your family to oversee scheduling, medication refills, and daily logistics.</p>
@@ -266,8 +297,10 @@
                         <div class="floating-badge badge-1">
                             <span style="color: var(--primary-accent); font-size: 20px;">✓</span> VIP Priority Support
                         </div>
-                        <div class="floating-badge badge-2">
-                            <span style="font-size: 20px;">🩺</span> Clinical Oversight
+                        <div class="floating-badge badge-2" style="display: flex; align-items: center; gap: 8px;">
+                            <span style="color: var(--primary-accent); display: inline-flex; align-items: center; justify-content: center; margin-right: 4px; line-height: 1;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                            </span> Clinical Oversight
                         </div>
                     </div>
                 </div>
@@ -375,26 +408,32 @@
 
             <div class="fade-up" style="transition-delay: 0.2s;">
                 <div class="badge-premium" style="margin-bottom: 16px; background: rgba(14,165,233,0.2); color: #38bdf8; border: 1px solid rgba(14,165,233,0.3);">Included in all packages</div>
-                <h2 style="font-size: 48px; line-height: 1.1; margin-bottom: 24px;">Family Peace of Mind <br> <span style="color: #38bdf8;">Digital Portal</span></h2>
+                <h2 style="font-size: 36px; line-height: 1.1; margin-bottom: 24px;">Family Peace of Mind <br> <span style="color: #38bdf8;">Digital Portal</span></h2>
                 <p style="color: rgba(255,255,255,0.6); font-size: 18px; margin-bottom: 32px;">Stay connected to your loved one's care from anywhere in the world. Our proprietary mobile dashboard gives you real-time access to daily vitals, shift notes, and direct messaging with the care team.</p>
                 
                 <div class="portal-features">
                     <div class="portal-feature-card fade-up" style="transition-delay: 0.3s;">
-                        <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; background: rgba(14,165,233,0.2); color: #38bdf8; display: flex; align-items: center; justify-content: center; font-size: 24px;">📱</div>
+                        <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; background: rgba(14,165,233,0.2); color: #38bdf8; display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        </div>
                         <div>
                             <h4 style="color: white; margin-bottom: 8px; font-size: 18px;">Real-Time Updates</h4>
                             <p style="color: rgba(255,255,255,0.5); font-size: 15px; margin: 0;">Receive instant push notifications when shifts begin and end, plus daily health summaries.</p>
                         </div>
                     </div>
                     <div class="portal-feature-card fade-up" style="transition-delay: 0.4s;">
-                        <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; background: rgba(14,165,233,0.2); color: #38bdf8; display: flex; align-items: center; justify-content: center; font-size: 24px;">📊</div>
+                        <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; background: rgba(14,165,233,0.2); color: #38bdf8; display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </div>
                         <div>
                             <h4 style="color: white; margin-bottom: 8px; font-size: 18px;">Vitals Tracking</h4>
                             <p style="color: rgba(255,255,255,0.5); font-size: 15px; margin: 0;">Monitor blood pressure, glucose levels, and medication adherence through beautiful charts.</p>
                         </div>
                     </div>
                     <div class="portal-feature-card fade-up" style="transition-delay: 0.5s;">
-                        <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; background: rgba(14,165,233,0.2); color: #38bdf8; display: flex; align-items: center; justify-content: center; font-size: 24px;">💬</div>
+                        <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; background: rgba(14,165,233,0.2); color: #38bdf8; display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </div>
                         <div>
                             <h4 style="color: white; margin-bottom: 8px; font-size: 18px;">Direct Team Chat</h4>
                             <p style="color: rgba(255,255,255,0.5); font-size: 15px; margin: 0;">Securely message your assigned RN or Care Manager directly through the app anytime.</p>
@@ -438,9 +477,18 @@
                 <div class="footer-widget">
                     <h4>Contact Info</h4>
                     <ul class="footer-links">
-                        <li>📞 1-800-CARE-NOW</li>
-                        <li>✉️ support@carepulse.com</li>
-                        <li>📍 123 Health Ave, Medical District</li>
+                        <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>1-800-CARE-NOW</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>support@carepulse.com</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>123 Health Ave, Medical District</span>
+                        </li>
                     </ul>
                 </div>
             </div>

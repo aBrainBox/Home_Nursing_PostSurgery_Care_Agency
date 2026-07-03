@@ -11,11 +11,35 @@
 </head>
 <body>
 
+    <!-- Healthcare Top Bar -->
+    <div class="healthcare-top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                <a href="tel:18002273669" class="top-bar-link" style="color: #ef4444; font-weight: 700;">
+                    <span class="emergency-tag">Emergency</span> 24/7 Hotline: 1-800-CARE-NOW
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-bar-item" style="color: #f1f5f9; display: flex; align-items: center; gap: 6px;">
+                    <span class="status-dot"></span>
+                    <span>Accepting Post-Surgery & Elder Care Patients</span>
+                </div>
+                <div style="width: 1px; height: 16px; background: rgba(255,255,255,0.2);"></div>
+                <a href="contact.html" class="top-bar-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Find Clinic</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="nav-brand">
-                <div class="nav-brand-icon">+</div>
-                <span>CarePulse</span>
+                <div class="nav-brand-icon" style="background: linear-gradient(135deg, #0284c7, #0ea5e9); border-radius: 8px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </div>
+                <span style="font-weight: 700; letter-spacing: -0.5px; color: var(--text-primary);">CarePulse</span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -27,12 +51,15 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
                 <button id="rtlToggle" class="action-icon" aria-label="Toggle RTL" title="Toggle RTL">⇄</button>
                 <a href="dashboard.html" class="action-icon" aria-label="Dashboard" title="Dashboard">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
                 </a>
                 <a href="login.html" class="btn btn-primary" style="height: 44px; padding: 0 20px;">Login</a>
+                <a href="book-care.html" class="btn btn-secondary" style="height: 44px; padding: 0 20px; font-weight: 600;">Book Care</a>
                 <button class="mobile-menu-toggle action-icon" aria-label="Toggle Menu">☰</button>
             </div>
         </div>
@@ -279,7 +306,7 @@
     <!-- 2. Premium Guarantee Banner -->
     <section class="premium-section" style="padding: 80px 0; background: var(--primary-bg); color: var(--text-primary); text-align: center;">
         <div class="container fade-up">
-            <h2 style="font-size: 36px; margin-bottom: 24px;">The CarePulse Guarantee</h2>
+            <h2 style="font-size: 32px; margin-bottom: 24px;">The CarePulse Guarantee</h2>
             <p style="color: var(--text-secondary); font-size: 18px; max-width: 700px; margin: 0 auto 40px;">If for any reason you feel your assigned caregiver is not the perfect fit for your family, we will provide a seamless replacement within 24 hours, no questions asked.</p>
             <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
                 <div style="display: flex; align-items: center; gap: 12px;">
@@ -298,18 +325,145 @@
         </div>
     </section>
 
+    <!-- Specialized Clinical Care Programs -->
+    <section class="premium-section bg-secondary" style="padding: 100px 0;">
+        <div class="container fade-up">
+            <div class="section-header text-center" style="max-width: 600px; margin: 0 auto 60px;">
+                <div class="badge-premium" style="margin: 0 auto 16px;">Specialized Programs</div>
+                <h2>Targeted Clinical Support</h2>
+                <p class="subheading">Beyond general home care, our registered nurses are trained in dedicated post-operative and chronic care protocols.</p>
+            </div>
+            
+            <div class="grid-3" style="gap: 32px;">
+                <div class="card" style="padding: 32px; border-top: 4px solid var(--primary-accent);">
+                    <div style="width: 48px; height: 48px; background: rgba(14,165,233,0.1); color: var(--primary-accent); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3 style="font-size: 20px; margin-bottom: 12px;">Orthopedic Rehabilitation</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0; line-height: 1.6;">Dedicated mobility care, transfer assistance, and physical therapy alignment following hip, knee, or joint replacement surgeries.</p>
+                </div>
+                <div class="card" style="padding: 32px; border-top: 4px solid var(--highlight-accent);">
+                    <div style="width: 48px; height: 48px; background: rgba(245,158,11,0.1); color: var(--highlight-accent); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3 style="font-size: 20px; margin-bottom: 12px;">Cardiopulmonary Recovery</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0; line-height: 1.6;">Strict blood pressure monitoring, oxygen saturation tracking, and liquid balance management for post-bypass or cardiac patients.</p>
+                </div>
+                <div class="card" style="padding: 32px; border-top: 4px solid var(--support-accent);">
+                    <div style="width: 48px; height: 48px; background: rgba(16,185,129,0.1); color: var(--support-accent); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </div>
+                    <h3 style="font-size: 20px; margin-bottom: 12px;">Advanced Wound Care</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0; line-height: 1.6;">Clinical dressing changes, infection prevention oversight, and suture care managed directly by licensed wound-care certified RNs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinical Care Roster -->
+    <section class="premium-section" style="padding: 100px 0; background: var(--primary-bg);">
+        <div class="container fade-up">
+            <div class="section-header text-center" style="max-width: 600px; margin: 0 auto 60px;">
+                <div class="badge-premium" style="margin: 0 auto 16px;">Our Experts</div>
+                <h2>Qualified Clinical Roster</h2>
+                <p class="subheading">Every CarePulse practitioner is fully licensed, insured, and subjected to rigorous clinical vetting.</p>
+            </div>
+            
+            <div class="grid-3" style="gap: 32px;">
+                <!-- Role 1 -->
+                <div class="card" style="padding: 40px; border-radius: 20px; text-align: center; border: 1px solid var(--border-color); background: var(--card-bg);">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(14,165,233,0.1); color: var(--primary-accent); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-weight: 700; font-size: 20px;">RN</div>
+                    <h3 style="font-size: 20px; margin-bottom: 12px; color: var(--text-primary);">Registered Nurses</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6; margin-bottom: 20px;">Manage complex post-surgical rehab, IV medication infusions, tracheostomy care, and clinical assessments under MD oversight.</p>
+                    <span style="font-size: 12px; font-weight: 600; color: var(--primary-accent); background: rgba(14,165,233,0.1); padding: 4px 12px; border-radius: 20px;">Full Medical Scope</span>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="card" style="padding: 40px; border-radius: 20px; text-align: center; border: 1px solid var(--border-color); background: var(--card-bg);">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(245,158,11,0.1); color: var(--highlight-accent); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-weight: 700; font-size: 20px;">LPN</div>
+                    <h3 style="font-size: 20px; margin-bottom: 12px; color: var(--text-primary);">Licensed Practical Nurses</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6; margin-bottom: 20px;">Administer oral medications, monitor basic vitals, implement wound dressing plans, and coordinate daily daily logs.</p>
+                    <span style="font-size: 12px; font-weight: 600; color: var(--highlight-accent); background: rgba(245,158,11,0.1); padding: 4px 12px; border-radius: 20px;">Nursing Support Scope</span>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="card" style="padding: 40px; border-radius: 20px; text-align: center; border: 1px solid var(--border-color); background: var(--card-bg);">
+                    <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(16,185,129,0.1); color: var(--support-accent); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-weight: 700; font-size: 20px;">CNA</div>
+                    <h3 style="font-size: 20px; margin-bottom: 12px; color: var(--text-primary);">Certified Care Aides</h3>
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6; margin-bottom: 20px;">Assist with daily hygiene, patient transfer/mobility protocols, meal prep, and personal companion support services.</p>
+                    <span style="font-size: 12px; font-weight: 600; color: var(--support-accent); background: rgba(16,185,129,0.1); padding: 4px 12px; border-radius: 20px;">Activities of Daily Living</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinical Quality Standards -->
+    <section class="premium-section bg-secondary" style="padding: 100px 0;">
+        <div class="container fade-up">
+            <div class="grid-2" style="gap: 60px; align-items: center;">
+                <div>
+                    <div class="badge-premium" style="margin-bottom: 16px;">Vetting & Integrity</div>
+                    <h2 style="font-size: 36px; margin-bottom: 24px; line-height: 1.2;">Clinical Oversight & Compliance Standards</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 32px; font-size: 16px; line-height: 1.6;">Patient safety is our primary focus. We implement absolute standards across licensing, background reviews, and ongoing medical audits.</p>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <div style="display: flex; gap: 16px;">
+                            <div style="color: var(--primary-accent); font-size: 20px; font-weight: bold;">✓</div>
+                            <div>
+                                <h4 style="font-size: 16px; margin-bottom: 4px; color: var(--text-primary);">Triple-Screen Background Checks</h4>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Comprehensive criminal background checks, license verification, and professional references required.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 16px;">
+                            <div style="color: var(--primary-accent); font-size: 20px; font-weight: bold;">✓</div>
+                            <div>
+                                <h4 style="font-size: 16px; margin-bottom: 4px; color: var(--text-primary);">HIPAA Encrypted Patient Portal</h4>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Patient charts, vitals, daily nurse logs, and medication updates are fully encrypted.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 16px;">
+                            <div style="color: var(--primary-accent); font-size: 20px; font-weight: bold;">✓</div>
+                            <div>
+                                <h4 style="font-size: 16px; margin-bottom: 4px; color: var(--text-primary);">Ongoing Clinical Inspections</h4>
+                                <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Surprise home safety audits performed by supervising clinical directors twice monthly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: var(--card-bg); padding: 48px; border-radius: 24px; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+                    <h3 style="font-size: 22px; margin-bottom: 24px; color: var(--text-primary);">Medicare & Insurance Support</h3>
+                    <p style="color: var(--text-secondary); font-size: 15px; line-height: 1.6; margin-bottom: 24px;">Our clinical support team coordinates pre-authorization procedures directly with your provider to maximize benefits.</p>
+                    
+                    <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px;">
+                        <li style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-secondary);">
+                            <span style="color: var(--support-accent); font-weight: bold;">✓</span> Long-Term Care Insurance Accepted
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-secondary);">
+                            <span style="color: var(--support-accent); font-weight: bold;">✓</span> Out-of-Network PPO Reimbursements
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-secondary);">
+                            <span style="color: var(--support-accent); font-weight: bold;">✓</span> Pre-Auth Documentation Handled by Staff
+                        </li>
+                    </ul>
+                    <a href="book-care.html" class="btn btn-primary" style="width: 100%; height: 48px; font-size: 14px;">Schedule Free Evaluation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 3. Final Call to Action -->
     <section class="premium-section" style="padding: 0 0 80px; background: var(--primary-bg);">
         <div class="container fade-up text-center">
             <div style="max-width: 600px; margin: 0 auto; background: var(--card-bg); padding: 64px; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
-                <h2 style="font-size: 32px; margin-bottom: 16px;">Ready to elevate your home care?</h2>
+                <h2 style="font-size: 28px; margin-bottom: 16px;">Ready to elevate your home care?</h2>
                 <p style="color: var(--text-secondary); margin-bottom: 32px;">Schedule a free, no-obligation consultation with our clinical directors today.</p>
                 <style>
                     .cta-btn { min-width: 240px; justify-content: center; }
                     @media (max-width: 640px) { .cta-btn { width: 100%; min-width: 100%; } }
                 </style>
                 <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                    <a href="contact.html" class="btn btn-primary cta-btn" style="height: 56px; padding: 0 40px; font-size: 16px;">Book Consultation</a>
+                    <a href="book-care.html" class="btn btn-primary cta-btn" style="height: 56px; padding: 0 40px; font-size: 16px;">Book Consultation</a>
                     <a href="tel:18002273669" class="btn btn-secondary cta-btn" style="height: 56px; padding: 0 40px; font-size: 16px;">Call Us Now</a>
                 </div>
             </div>
@@ -362,9 +516,18 @@
                 <div class="footer-widget">
                     <h4>Contact Info</h4>
                     <ul class="footer-links">
-                        <li>📞 1-800-CARE-NOW</li>
-                        <li>✉️ support@carepulse.com</li>
-                        <li>📍 123 Health Ave, Medical District</li>
+                        <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>1-800-CARE-NOW</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>support@carepulse.com</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 8px; color: var(--text-secondary);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-accent); flex-shrink: 0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>123 Health Ave, Medical District</span>
+                        </li>
                     </ul>
                 </div>
             </div>
